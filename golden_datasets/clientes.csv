@@ -1,0 +1,501 @@
+id_cliente,cpf,nome,email,telefone,cidade,estado,data_cadastro,idade,ativo,saldo,categoria,score_credito
+70,10000000070,Nelson Santos,nelson.santos70@example.com,(23) 98269-3725,Goiania,GO,2022-05-11,21,True,4527.81,bronze,600
+100,10000000100,Carla Costa,carla.costa100@example.com,(83) 98354-6295,Goiania,GO,2022-07-18,37,False,558.44,platina,610
+148,10000000148,Felipe Souza,felipe.souza148@example.com,(34) 95742-1613,Recife,PE,2019-02-07,56,True,13891.05,ouro,591
+306,10000000306,Otavio Araujo,otavio.araujo306@example.com,(99) 93496-6971,Vitoria,ES,2022-07-19,72,True,7739.19,prata,812
+62,10000000062,Ana Dias,ana.dias62@example.com,(35) 99494-6927,Fortaleza,CE,2025-12-25,81,False,11279.85,prata,573
+252,10000000252,Lucas Silva,lucas.silva252@example.com,(49) 96094-5593,Salvador,BA,2024-07-06,30,True,1582.98,platina,628
+6,10000000006,Henrique Costa,henrique.costa6@example.com,(92) 94598-6313,Fortaleza,CE,2019-08-18,47,True,11978.21,platina,574
+114,10000000114,Vanessa Martins,vanessa.martins114@example.com,(74) 99782-1269,Sao Paulo,SP,2024-10-11,48,True,4014.72,bronze,661
+345,10000000345,Ana Souza,ana.souza345@example.com,(52) 98801-8654,Goiania,GO,2025-01-23,52,True,6926.18,platina,439
+186,10000000186,Carla Martins,carla.martins186@example.com,(62) 99755-9300,Vitoria,ES,2023-09-10,22,False,10375.33,bronze,411
+71,10000000071,Nelson Pereira,nelson.pereira71@example.com,(83) 93950-3785,Curitiba,PR,2020-12-18,28,False,9105.51,prata,809
+65,10000000065,Rafael Pereira,rafael.pereira65@example.com,(64) 96568-9318,Sao Paulo,SP,2021-12-30,18,False,10753.79,platina,452
+122,10000000122,Mariana Ribeiro,mariana.ribeiro122@example.com,(97) 93621-1510,Brasilia,DF,2020-08-07,74,True,5259.55,ouro,837
+185,10000000185,Gabriela Martins,gabriela.martins185@example.com,(19) 97703-9180,Porto Alegre,RS,2020-07-24,56,False,13937.94,bronze,630
+317,10000000317,Felipe Barbosa,felipe.barbosa317@example.com,(98) 96614-8429,Porto Alegre,RS,2025-09-09,26,True,5362.28,prata,
+144,10000000144,Gabriela Rocha,gabriela.rocha144@example.com,(82) 95480-5715,Salvador,BA,2020-05-14,66,False,12184.85,prata,
+225,10000000225,Gabriela Pereira,gabriela.pereira225@example.com,(24) 93693-8365,Vitoria,ES,2024-03-23,58,False,1371.42,ouro,512
+243,10000000243,Gabriela Gomes,gabriela.gomes243@example.com,(80) 95346-5612,Manaus,AM,2022-05-03,48,True,269.35,platina,457
+338,10000000338,Karina Rocha,karina.rocha338@example.com,(83) 91781-7527,Porto Alegre,RS,2020-02-10,38,True,5083.4,bronze,599
+71,10000000071,Nelson Pereira,nelson.pereira71@example.com,(83) 93950-3785,Curitiba,PR,2020-12-18,28,True,2038.69,prata,718
+288,10000000288,Rafael Lima,rafael.lima288@example.com,(51) 94560-4291,Manaus,AM,2021-05-08,55,True,13858.42,bronze,553
+283,10000000283,Otavio Araujo,otavio.araujo283@example.com,(87) 98751-6952,Brasilia,DF,2024-01-28,32,True,11269.46,prata,302
+95,10000000095,Vanessa Souza,vanessa.souza95@example.com,(38) 93248-5186,Belo Horizonte,MG,2022-03-31,59,True,-93.93,ouro,537
+28,10000000028,Otavio Ribeiro,otavio.ribeiro28@example.com,(40) 94652-1387,Porto Alegre,RS,2021-03-02,69,False,3818.35,bronze,585
+4,10000000004,Sabrina Santos,sabrina.santos4@example.com,(48) 96925-4150,Recife,PE,2019-10-12,23,True,11482.56,bronze,538
+276,10000000276,Carla Ribeiro,carla.ribeiro276@example.com,(62) 97557-8479,Salvador,BA,2022-01-18,67,False,11898.44,prata,415
+136,10000000136,Patricia Lima,,(24) 98060-3194,Brasilia,DF,2021-12-19,64,False,5172.03,platina,352
+249,10000000249,Eduarda Nascimento,eduarda.nascimento249@example.com,(19) 92425-7358,Salvador,BA,2025-03-28,68,False,12777.67,platina,312
+86,10000000086,Patricia Martins,patricia.martins86@example.com,(52) 93430-2076,Sao Paulo,SP,2020-05-31,53,False,5404.02,ouro,764
+257,10000000257,Gabriela Nascimento,gabriela.nascimento257@example.com,(13) 91145-8767,Goiania,GO,2020-06-25,40,False,1254.16,prata,723
+374,10000000374,Gabriela Rocha,gabriela.rocha374@example.com,(36) 99589-5034,Recife,PE,2021-09-19,27,True,9293.79,platina,538
+339,10000000339,Daniel Martins,daniel.martins339@example.com,(57) 96903-5222,Manaus,AM,2022-11-10,20,False,1379.18,prata,890
+111,10000000111,Henrique Martins,henrique.martins111@example.com,(64) 91872-7495,Salvador,BA,2024-08-18,65,True,5485.57,bronze,683
+293,10000000293,Carla Costa,carla.costa293@example.com,(26) 97180-1665,Rio de Janeiro,RJ,2023-10-22,53,True,8703.99,bronze,762
+284,10000000284,Joao Dias,joao.dias284@example.com,(24) 91750-3689,Brasilia,DF,2024-07-09,35,False,1157.9,prata,492
+311,10000000311,Bruno Almeida,bruno.almeida311@example.com,(44) 97052-4834,Fortaleza,CE,2019-06-25,44,False,5515.44,platina,
+13,10000000013,Lucas Martins,lucas.martins13@example.com,(42) 94681-2049,Brasilia,DF,2022-10-16,20,True,8620.82,bronze,372
+194,10000000194,Karina Santos,karina.santos194@example.com,(34) 97116-3316,Curitiba,PR,2024-09-23,67,False,8744.6,platina,733
+318,10000000318,Rafael Barbosa,rafael.barbosa318@example.com,(30) 92577-3906,Goiania,GO,2024-05-03,22,True,944.44,prata,852
+319,10000000319,Nelson Barbosa,nelson.barbosa319@example.com,(16) 99680-8028,Recife,PE,2021-07-28,79,False,4933.03,bronze,735
+38,10000000038,Eduarda Almeida,eduarda.almeida38@example.com,(38) 92052-7797,Recife,PE,2023-07-28,60,False,5944.5,prata,730
+88,10000000088,Daniel Araujo,daniel.araujo88@example.com,(43) 97132-3500,Recife,PE,2024-04-26,26,True,12392.46,bronze,742
+54,10000000054,Bruno Pereira,bruno.pereira54@example.com,(49) 92395-5066,Rio de Janeiro,RJ,2020-04-30,71,True,11523.25,platina,761
+84,10000000084,Henrique Araujo,henrique.araujo84@example.com,(17) 93076-7897,Belo Horizonte,MG,2024-11-24,32,True,6881.81,ouro,825
+209,10000000209,Daniel Pereira,daniel.pereira209@example.com,(60) 96759-8035,Sao Paulo,SP,2022-07-12,35,True,3793.0,bronze,554
+231,10000000231,Mariana Pereira,mariana.pereira231@example.com,(78) 95082-9907,Recife,PE,2019-03-21,66,False,9328.12,bronze,823
+18,10000000018,Felipe Carvalho,felipe.carvalho18@example.com,(44) 98454-5673,Belo Horizonte,MG,2023-09-29,80,True,2443.42,prata,359
+42,10000000042,Nelson Nascimento,nelson.nascimento42@example.com,(80) 91853-6733,Sao Paulo,SP,2021-07-07,26,True,11190.61,prata,504
+323,10000000323,Felipe Santos,felipe.santos323@example.com,(54) 91852-3633,Curitiba,PR,2023-05-13,18,False,7698.67,bronze,594
+131,10000000131,Ana Oliveira,ana.oliveira131@example.com,(84) 95336-4453,Belo Horizonte,MG,2025-06-01,71,False,11748.03,ouro,818
+372,10000000372,Henrique Pereira,henrique.pereira372@example.com,(61) 98300-9269,Belo Horizonte,MG,2020-01-04,46,False,3991.64,platina,451
+28,10000000028,Otavio Ribeiro,otavio.ribeiro28@example.com,(40) 94652-1387,Porto Alegre,RS,2021-03-02,69,False,3818.35,bronze,585
+317,10000000317,Felipe Barbosa,felipe.barbosa317@example.com,(98) 96614-8429,Porto Alegre,RS,2025-09-09,26,True,5362.28,prata,
+210,10000000210,Vanessa Lima,,(95) 95942-4366,Manaus,AM,2024-10-21,83,True,11091.58,ouro,355
+198,10000000198,Bruno Martins,bruno.martins198@example.com,(65) 92677-5055,Brasilia,DF,2022-05-04,22,False,3573.64,bronze,749
+307,10000000307,Nelson Nascimento,nelson.nascimento307@example.com,(53) 98863-8583,Salvador,BA,2023-12-30,63,False,7048.06,bronze,479
+189,10000000189,Eduarda Ribeiro,eduarda.ribeiro189@example.com,(37) 99537-8912,Porto Alegre,RS,2022-11-27,78,True,6291.57,platina,626
+248,10000000248,Rafael Pereira,rafael.pereira248@example.com,(68) 93832-3738,Sao Paulo,SP,2021-05-17,42,True,161.48,bronze,745
+203,10000000203,Lucas Oliveira,lucas.oliveira203@example.com,(65) 94470-9105,Brasilia,DF,2022-01-04,59,False,4735.2,prata,879
+25,10000000025,Otavio Dias,otavio.dias25@example.com,(12) 92832-2232,Manaus,AM,2020-09-02,22,False,8528.9,prata,740
+213,10000000213,Rafael Gomes,rafael.gomes213@example.com,(21) 99791-9808,Recife,PE,2025-11-28,37,False,795.75,bronze,823
+96,10000000096,Sabrina Almeida,sabrina.almeida96@example.com,(96) 96802-2180,Brasilia,DF,2023-06-15,23,False,-209.51,bronze,620
+153,10000000153,Henrique Pereira,henrique.pereira153@example.com,(88) 97121-7813,Fortaleza,CE,2025-02-27,78,True,11308.82,bronze,838
+320,10000000320,Patricia Almeida,patricia.almeida320@example.com,(80) 97695-5223,Sao Paulo,SP,2021-02-13,18,True,8458.8,bronze,
+357,10000000357,Eduarda Dias,eduarda.dias357@example.com,(40) 96189-6690,Sao Paulo,SP,2023-12-02,42,True,10183.37,ouro,437
+127,10000000127,Ana Ribeiro,ana.ribeiro127@example.com,(70) 93126-2412,Brasilia,DF,2019-09-27,57,False,6127.11,bronze,620
+97,10000000097,Tiago Carvalho,tiago.carvalho97@example.com,(48) 92887-7636,Manaus,AM,2019-03-27,59,True,11920.49,platina,670
+375,10000000375,Nelson Gomes,nelson.gomes375@example.com,(52) 96644-1396,Salvador,BA,2022-06-02,39,False,9051.43,platina,449
+105,10000000105,Eduarda Ribeiro,eduarda.ribeiro105@example.com,(95) 97421-3112,Porto Alegre,RS,2025-09-03,28,False,8163.29,ouro,430
+109,10000000109,Patricia Rodrigues,patricia.rodrigues109@example.com,(84) 98218-8564,Salvador,BA,2022-02-28,66,False,14477.16,prata,441
+353,10000000353,Gabriela Nascimento,gabriela.nascimento353@example.com,(26) 95078-7304,Recife,PE,2023-12-20,49,True,2587.29,bronze,833
+30,10000000030,Nelson Ribeiro,nelson.ribeiro30@example.com,(66) 99379-2894,Manaus,AM,2023-04-27,42,False,187.99,platina,301
+266,10000000266,Nelson Carvalho,nelson.carvalho266@example.com,(60) 91076-1618,Recife,PE,2024-12-26,43,False,14226.06,ouro,843
+368,10000000368,Henrique Rodrigues,,(99) 95521-9376,Salvador,BA,2025-03-28,37,True,84.91,ouro,459
+39,10000000039,Tiago Silva,tiago.silva39@example.com,(11) 96763-5892,Vitoria,ES,2023-05-17,71,True,7067.56,ouro,746
+193,10000000193,Patricia Barbosa,patricia.barbosa193@example.com,(60) 97431-2871,Goiania,GO,2022-11-26,63,False,9069.12,ouro,386
+52,10000000052,Joao Silva,joao.silva52@example.com,(46) 91745-1893,Manaus,AM,2025-03-16,55,True,9386.98,platina,405
+92,10000000092,Felipe Pereira,felipe.pereira92@example.com,(19) 93324-1502,Vitoria,ES,2020-01-11,85,True,2000.7,ouro,766
+87,10000000087,Nelson Santos,nelson.santos87@example.com,(94) 94522-8046,Manaus,AM,2024-01-24,47,False,4753.44,platina,708
+83,10000000083,Vanessa Silva,vanessa.silva83@example.com,(29) 93129-9850,Porto Alegre,RS,2021-10-23,40,True,9746.39,bronze,
+118,10000000118,Joao Barbosa,joao.barbosa118@example.com,(80) 98756-5150,Recife,PE,2019-05-30,42,False,5033.1,bronze,639
+130,10000000130,Sabrina Nascimento,sabrina.nascimento130@example.com,(89) 99740-2530,Rio de Janeiro,RJ,2024-08-20,39,False,-310.78,platina,856
+299,10000000299,Nelson Oliveira,nelson.oliveira299@example.com,(14) 98523-6434,Manaus,AM,2019-06-05,29,True,341.16,ouro,871
+219,10000000219,Nelson Araujo,nelson.araujo219@example.com,(84) 97108-2956,Porto Alegre,RS,2024-08-18,24,False,14543.33,ouro,855
+275,10000000275,Lucas Araujo,lucas.araujo275@example.com,(23) 91751-1158,Recife,PE,2020-07-20,39,False,5041.67,platina,574
+27,10000000027,Felipe Gomes,felipe.gomes27@example.com,(53) 97745-5065,Belo Horizonte,MG,2021-12-28,38,True,5429.4,bronze,781
+152,10000000152,Henrique Souza,henrique.souza152@example.com,(50) 93616-7642,Goiania,GO,2024-08-20,57,True,9400.03,ouro,676
+324,10000000324,Isabela Almeida,isabela.almeida324@example.com,(15) 97296-7564,Salvador,BA,2025-11-19,84,False,10529.89,bronze,479
+271,10000000271,Gabriela Silva,gabriela.silva271@example.com,(23) 99524-5423,Porto Alegre,RS,2025-12-25,35,False,12375.12,bronze,823
+258,10000000258,Mariana Ribeiro,mariana.ribeiro258@example.com,(70) 95950-9530,Fortaleza,CE,2025-12-29,68,True,-386.11,ouro,874
+4,10000000004,Sabrina Santos,sabrina.santos4@example.com,(48) 96925-4150,Recife,PE,2019-10-12,23,False,1264.47,ouro,705
+302,10000000302,Ana Rocha,ana.rocha302@example.com,(28) 97406-9941,Rio de Janeiro,RJ,2022-04-23,36,False,9997.98,ouro,311
+360,10000000360,Vanessa Ribeiro,vanessa.ribeiro360@example.com,(19) 99830-7348,Vitoria,ES,2021-02-16,85,False,11368.88,prata,589
+64,10000000064,Eduarda Rocha,eduarda.rocha64@example.com,(45) 97807-8905,Manaus,AM,2024-04-18,49,False,8044.61,platina,495
+113,10000000113,Carla Silva,carla.silva113@example.com,(30) 99991-9647,Porto Alegre,RS,2023-09-30,32,False,3183.42,bronze,348
+286,10000000286,Rafael Pereira,,(17) 98091-8912,Fortaleza,CE,2024-09-13,40,True,10822.67,prata,406
+325,10000000325,Otavio Silva,otavio.silva325@example.com,(77) 95685-4190,Curitiba,PR,2019-05-18,83,True,9035.44,bronze,668
+11,10000000011,Rafael Silva,rafael.silva11@example.com,(13) 92832-6947,Vitoria,ES,2022-06-13,48,True,3233.51,bronze,387
+138,10000000138,Karina Dias,karina.dias138@example.com,(36) 99341-7576,Salvador,BA,2024-08-10,23,True,103.17,ouro,785
+227,10000000227,Bruno Lima,bruno.lima227@example.com,(33) 91509-7625,Porto Alegre,RS,2024-01-27,49,True,6661.67,prata,
+373,10000000373,Carla Rocha,carla.rocha373@example.com,(81) 97540-5301,Vitoria,ES,2019-12-15,69,False,11494.29,prata,438
+355,10000000355,Bruno Rodrigues,bruno.rodrigues355@example.com,(66) 96316-1246,Sao Paulo,SP,2020-11-16,53,True,9552.93,prata,393
+301,10000000301,Tiago Souza,tiago.souza301@example.com,(56) 99238-2738,Manaus,AM,2022-04-02,56,True,3863.52,platina,690
+31,10000000031,Sabrina Rodrigues,sabrina.rodrigues31@example.com,(96) 96409-6143,Salvador,BA,2020-05-25,56,False,9836.84,ouro,712
+90,10000000090,Lucas Santos,lucas.santos90@example.com,(30) 98900-4674,Vitoria,ES,2020-03-19,62,False,1280.72,ouro,887
+280,10000000280,Patricia Costa,patricia.costa280@example.com,(52) 94946-6421,Sao Paulo,SP,2022-02-13,24,True,8032.68,platina,712
+321,10000000321,Gabriela Araujo,gabriela.araujo321@example.com,(30) 97980-5155,Recife,PE,2021-12-06,72,False,8984.15,platina,508
+204,10000000204,Karina Souza,karina.souza204@example.com,(69) 91266-3035,Belo Horizonte,MG,2020-10-09,74,False,-489.52,platina,507
+253,10000000253,Nelson Oliveira,nelson.oliveira253@example.com,(63) 98937-9462,Curitiba,PR,2023-03-12,25,True,517.06,platina,438
+239,10000000239,Carla Almeida,carla.almeida239@example.com,(32) 92453-6500,Salvador,BA,2024-01-04,19,False,2750.11,bronze,658
+363,10000000363,Carla Martins,carla.martins363@example.com,(82) 97814-7046,Goiania,GO,2019-08-27,52,True,10881.66,ouro,379
+161,10000000161,Tiago Araujo,tiago.araujo161@example.com,(97) 96253-4881,Vitoria,ES,2022-05-21,36,True,5910.18,ouro,362
+191,10000000191,Otavio Almeida,otavio.almeida191@example.com,(34) 98080-7481,Recife,PE,2019-04-30,43,False,8679.15,platina,304
+369,10000000369,Lucas Almeida,lucas.almeida369@example.com,(49) 92505-7550,Curitiba,PR,2025-05-19,45,True,10715.5,platina,477
+192,10000000192,Gabriela Nascimento,gabriela.nascimento192@example.com,(19) 92667-9796,Manaus,AM,2021-02-04,64,False,2554.65,bronze,568
+293,10000000293,Carla Costa,carla.costa293@example.com,(26) 97180-1665,Rio de Janeiro,RJ,2023-10-22,53,True,8888.18,prata,615
+205,10000000205,Eduarda Lima,eduarda.lima205@example.com,(46) 92529-6905,Rio de Janeiro,RJ,2021-10-22,28,False,9799.89,prata,353
+356,10000000356,Tiago Rocha,tiago.rocha356@example.com,(58) 92466-5075,Manaus,AM,2020-10-07,81,True,10132.14,ouro,361
+374,10000000374,Gabriela Rocha,gabriela.rocha374@example.com,(36) 99589-5034,Recife,PE,2021-09-19,27,False,11539.96,ouro,889
+322,10000000322,Sabrina Rocha,sabrina.rocha322@example.com,(82) 98925-5157,Rio de Janeiro,RJ,2022-06-10,62,False,10904.63,bronze,535
+127,10000000127,Ana Ribeiro,ana.ribeiro127@example.com,(70) 93126-2412,Brasilia,DF,2019-09-27,57,False,14993.72,platina,838
+110,10000000110,Bruno Rocha,bruno.rocha110@example.com,(24) 99452-3042,Salvador,BA,2022-03-13,28,True,3728.27,prata,747
+125,10000000125,Joao Rocha,joao.rocha125@example.com,(20) 98406-3828,Curitiba,PR,2023-12-29,29,False,9851.52,bronze,863
+280,10000000280,Patricia Costa,patricia.costa280@example.com,(52) 94946-6421,Sao Paulo,SP,2022-02-13,24,True,8032.68,platina,712
+79,10000000079,Otavio Lima,otavio.lima79@example.com,(28) 91742-1609,Goiania,GO,2022-05-31,81,True,1006.48,prata,697
+17,10000000017,Sabrina Santos,sabrina.santos17@example.com,(80) 91241-2528,Belo Horizonte,MG,2021-08-26,39,False,7027.44,prata,710
+217,10000000217,Patricia Martins,patricia.martins217@example.com,(74) 93734-7024,Brasilia,DF,2020-10-06,50,True,13361.16,bronze,533
+173,10000000173,Henrique Lima,henrique.lima173@example.com,(21) 91519-2531,Goiania,GO,2023-07-19,66,False,8066.87,bronze,309
+256,10000000256,Lucas Costa,lucas.costa256@example.com,(99) 92480-5670,Porto Alegre,RS,2019-04-23,67,True,2025.06,prata,526
+130,10000000130,Sabrina Nascimento,sabrina.nascimento130@example.com,(89) 99740-2530,Rio de Janeiro,RJ,2024-08-20,39,True,2153.61,ouro,
+327,10000000327,Sabrina Ribeiro,sabrina.ribeiro327@example.com,(46) 94707-4187,Salvador,BA,2024-02-06,69,True,3547.17,platina,818
+220,10000000220,Otavio Lima,otavio.lima220@example.com,(81) 98483-1130,Porto Alegre,RS,2023-02-20,43,False,8239.0,ouro,548
+13,10000000013,Lucas Martins,lucas.martins13@example.com,(42) 94681-2049,Brasilia,DF,2022-10-16,20,True,11884.89,prata,648
+235,10000000235,Patricia Souza,patricia.souza235@example.com,(88) 94584-1326,Sao Paulo,SP,2024-11-26,79,True,4641.88,prata,433
+7,10000000007,Tiago Araujo,tiago.araujo7@example.com,(61) 98517-3340,Curitiba,PR,2021-12-20,35,True,11047.33,ouro,898
+342,10000000342,Mariana Nascimento,mariana.nascimento342@example.com,(57) 99535-8377,Fortaleza,CE,2023-08-23,39,True,12740.28,prata,540
+299,10000000299,Nelson Oliveira,nelson.oliveira299@example.com,(14) 98523-6434,Manaus,AM,2019-06-05,29,True,341.16,ouro,871
+44,10000000044,Daniel Silva,daniel.silva44@example.com,(59) 97498-4249,Porto Alegre,RS,2019-11-08,49,True,10306.49,ouro,423
+350,10000000350,Daniel Martins,daniel.martins350@example.com,(90) 99060-4076,Vitoria,ES,2022-08-06,20,True,269.3,bronze,490
+260,10000000260,Henrique Souza,henrique.souza260@example.com,(51) 93292-1417,Vitoria,ES,2024-07-30,55,False,13557.13,platina,697
+358,10000000358,Bruno Rocha,bruno.rocha358@example.com,(48) 99892-9029,Manaus,AM,2021-02-16,41,False,4517.05,platina,581
+78,10000000078,Otavio Ribeiro,otavio.ribeiro78@example.com,(44) 97242-7086,Goiania,GO,2020-03-19,47,False,-112.12,ouro,526
+263,10000000263,Karina Ribeiro,karina.ribeiro263@example.com,(70) 92929-8709,Porto Alegre,RS,2019-08-08,27,False,13286.1,bronze,690
+43,10000000043,Vanessa Pereira,vanessa.pereira43@example.com,(96) 92874-4571,Curitiba,PR,2024-03-19,50,False,2100.73,bronze,467
+75,10000000075,Eduarda Santos,eduarda.santos75@example.com,(50) 98222-1546,Goiania,GO,2025-07-01,64,True,897.07,ouro,634
+139,10000000139,Eduarda Barbosa,eduarda.barbosa139@example.com,(89) 96218-3662,Rio de Janeiro,RJ,2023-05-29,56,False,7363.38,platina,876
+214,10000000214,Eduarda Dias,eduarda.dias214@example.com,(92) 92083-6081,Salvador,BA,2023-11-27,48,True,3289.44,platina,418
+241,10000000241,Tiago Almeida,tiago.almeida241@example.com,(15) 95831-1328,Rio de Janeiro,RJ,2022-07-29,51,True,10536.3,ouro,696
+85,10000000085,Otavio Barbosa,otavio.barbosa85@example.com,(16) 99543-5941,Curitiba,PR,2024-02-20,21,True,14978.09,platina,736
+75,10000000075,Eduarda Santos,eduarda.santos75@example.com,(50) 98222-1546,Goiania,GO,2025-07-01,64,False,10769.73,ouro,721
+193,10000000193,Patricia Barbosa,patricia.barbosa193@example.com,(60) 97431-2871,Goiania,GO,2022-11-26,63,False,9069.12,ouro,386
+132,10000000132,Mariana Lima,mariana.lima132@example.com,(18) 93589-8202,Fortaleza,CE,2023-08-30,79,False,2662.36,prata,620
+298,10000000298,Carla Santos,carla.santos298@example.com,(79) 99736-1120,Rio de Janeiro,RJ,2019-09-26,44,True,12906.74,platina,406
+218,10000000218,Ana Souza,ana.souza218@example.com,(71) 96963-7274,Belo Horizonte,MG,2020-09-06,40,True,8069.4,platina,529
+230,10000000230,Felipe Nascimento,felipe.nascimento230@example.com,(30) 91567-5026,Porto Alegre,RS,2022-04-23,81,False,13183.07,platina,362
+137,10000000137,Gabriela Ribeiro,gabriela.ribeiro137@example.com,(60) 99261-8378,Brasilia,DF,2025-03-02,53,True,1494.28,bronze,703
+348,10000000348,Nelson Lima,nelson.lima348@example.com,(11) 99981-7121,Vitoria,ES,2021-02-11,70,False,5618.66,prata,699
+14,10000000014,Bruno Almeida,bruno.almeida14@example.com,(53) 92160-9423,Sao Paulo,SP,2021-09-01,53,False,2820.67,prata,884
+309,10000000309,Sabrina Nascimento,sabrina.nascimento309@example.com,(80) 98734-3435,Brasilia,DF,2023-02-07,68,True,13317.28,ouro,437
+80,10000000080,Sabrina Gomes,sabrina.gomes80@example.com,(30) 97797-2622,Vitoria,ES,2024-06-27,70,False,7.1,ouro,522
+178,10000000178,Nelson Costa,nelson.costa178@example.com,(59) 92404-5839,Goiania,GO,2021-10-06,27,True,3653.57,platina,457
+139,10000000139,Eduarda Barbosa,eduarda.barbosa139@example.com,(89) 96218-3662,Rio de Janeiro,RJ,2023-05-29,56,False,7363.38,platina,876
+20,10000000020,Carla Almeida,carla.almeida20@example.com,(83) 95033-1651,Recife,PE,2025-12-11,28,False,9689.28,ouro,567
+162,10000000162,Tiago Costa,tiago.costa162@example.com,(82) 99120-1768,Goiania,GO,2022-11-11,66,False,10292.78,platina,452
+259,10000000259,Vanessa Lima,vanessa.lima259@example.com,(72) 92045-6509,Porto Alegre,RS,2022-02-06,59,False,3547.78,ouro,492
+63,10000000063,Joao Martins,joao.martins63@example.com,(14) 94920-3594,Manaus,AM,2022-06-26,19,False,944.74,bronze,772
+322,10000000322,Sabrina Rocha,sabrina.rocha322@example.com,(82) 98925-5157,Rio de Janeiro,RJ,2022-06-10,62,True,8142.0,prata,489
+157,10000000157,Patricia Souza,patricia.souza157@example.com,(28) 97887-7135,Porto Alegre,RS,2023-04-16,75,False,5322.51,prata,656
+134,10000000134,Bruno Lima,bruno.lima134@example.com,(64) 95067-3616,Recife,PE,2022-09-03,58,True,11328.38,platina,827
+340,10000000340,Sabrina Costa,sabrina.costa340@example.com,(97) 99363-8987,Porto Alegre,RS,2024-01-05,28,False,9011.79,platina,448
+365,10000000365,Nelson Santos,nelson.santos365@example.com,(97) 98515-7997,Goiania,GO,2020-03-02,39,True,8024.46,ouro,461
+120,10000000120,Carla Gomes,carla.gomes120@example.com,(34) 99937-5813,Vitoria,ES,2022-08-08,31,True,4582.76,ouro,613
+289,10000000289,Karina Santos,karina.santos289@example.com,(85) 97839-9747,Salvador,BA,2022-03-17,72,True,7602.31,bronze,690
+135,10000000135,Joao Rocha,joao.rocha135@example.com,(61) 99281-8491,Belo Horizonte,MG,2021-09-13,45,False,254.2,ouro,806
+267,10000000267,Ana Almeida,ana.almeida267@example.com,(55) 96113-3112,Curitiba,PR,2020-02-25,67,False,14389.39,prata,546
+21,10000000021,Karina Almeida,karina.almeida21@example.com,(96) 95915-8491,Porto Alegre,RS,2022-07-19,27,True,6603.43,bronze,375
+182,10000000182,Joao Rocha,joao.rocha182@example.com,(42) 99123-4203,Sao Paulo,SP,2024-02-19,31,True,4222.2,platina,640
+149,10000000149,Sabrina Barbosa,sabrina.barbosa149@example.com,(28) 99261-8668,Fortaleza,CE,2022-01-22,42,True,4625.6,platina,563
+29,10000000029,Rafael Carvalho,rafael.carvalho29@example.com,(79) 96425-1452,Goiania,GO,2020-04-17,51,True,8499.14,ouro,339
+95,10000000095,Vanessa Souza,vanessa.souza95@example.com,(38) 93248-5186,Belo Horizonte,MG,2022-03-31,59,True,-380.19,platina,479
+181,10000000181,Henrique Barbosa,henrique.barbosa181@example.com,(32) 93274-5405,Rio de Janeiro,RJ,2022-05-18,52,False,1761.99,prata,745
+124,10000000124,Henrique Santos,henrique.santos124@example.com,(74) 99482-7340,Belo Horizonte,MG,2025-04-19,33,False,11511.95,platina,519
+146,10000000146,Rafael Almeida,rafael.almeida146@example.com,(23) 97771-6411,Goiania,GO,2024-04-18,30,True,-419.69,prata,716
+10,10000000010,Isabela Barbosa,isabela.barbosa10@example.com,(24) 95889-9317,Rio de Janeiro,RJ,2025-10-30,43,True,5295.66,prata,852
+9,10000000009,Mariana Carvalho,mariana.carvalho9@example.com,(78) 95119-1188,Vitoria,ES,2020-04-14,52,False,1229.06,platina,461
+362,10000000362,Mariana Rocha,mariana.rocha362@example.com,(86) 95193-1804,Brasilia,DF,2023-02-09,46,True,-297.17,prata,803
+196,10000000196,Mariana Dias,mariana.dias196@example.com,(63) 99056-7809,Brasilia,DF,2023-12-24,80,True,781.39,bronze,525
+308,10000000308,Carla Nascimento,carla.nascimento308@example.com,(36) 95312-2252,Rio de Janeiro,RJ,2019-11-05,20,True,12095.96,platina,517
+313,10000000313,Mariana Almeida,mariana.almeida313@example.com,(55) 98976-8898,Brasilia,DF,2025-10-10,18,True,6318.43,prata,378
+69,10000000069,Sabrina Carvalho,sabrina.carvalho69@example.com,(73) 99864-1588,Salvador,BA,2025-12-04,26,True,9283.0,ouro,532
+129,10000000129,Bruno Santos,bruno.santos129@example.com,(32) 93653-6286,Brasilia,DF,2021-07-12,62,False,12611.97,ouro,501
+255,10000000255,Otavio Barbosa,otavio.barbosa255@example.com,(26) 91500-4963,Recife,PE,2023-03-06,80,False,2252.55,platina,900
+32,10000000032,Sabrina Pereira,sabrina.pereira32@example.com,(59) 93851-5930,Curitiba,PR,2023-07-22,18,True,9199.78,platina,868
+188,10000000188,Sabrina Almeida,sabrina.almeida188@example.com,(70) 99199-3469,Fortaleza,CE,2022-11-13,21,False,1120.52,platina,387
+128,10000000128,Nelson Oliveira,nelson.oliveira128@example.com,(93) 92215-8372,Rio de Janeiro,RJ,2024-03-23,84,False,1489.19,prata,432
+148,10000000148,Felipe Souza,felipe.souza148@example.com,(34) 95742-1613,Recife,PE,2019-02-07,56,True,13891.05,ouro,591
+2,10000000002,Vanessa Silva,vanessa.silva2@example.com,(94) 99928-7873,Brasilia,DF,2021-06-21,75,False,12046.17,bronze,463
+329,10000000329,Otavio Martins,otavio.martins329@example.com,(72) 92904-5224,Vitoria,ES,2019-10-04,66,True,9992.15,prata,623
+331,10000000331,Gabriela Nascimento,gabriela.nascimento331@example.com,(98) 94115-9175,Rio de Janeiro,RJ,2021-03-28,48,True,13027.51,prata,534
+80,10000000080,Sabrina Gomes,sabrina.gomes80@example.com,(30) 97797-2622,Vitoria,ES,2024-06-27,70,False,7.1,ouro,522
+227,10000000227,Bruno Lima,bruno.lima227@example.com,(33) 91509-7625,Porto Alegre,RS,2024-01-27,49,True,730.78,bronze,860
+300,10000000300,Henrique Nascimento,henrique.nascimento300@example.com,(91) 97626-8094,Recife,PE,2022-07-19,20,False,9936.13,bronze,364
+73,10000000073,Nelson Nascimento,nelson.nascimento73@example.com,(36) 97302-8916,Fortaleza,CE,2020-03-12,48,False,8364.8,ouro,
+116,10000000116,Lucas Nascimento,,(19) 96649-4950,Manaus,AM,2020-02-29,60,True,187.2,ouro,479
+58,10000000058,Otavio Santos,otavio.santos58@example.com,(62) 95460-9199,Fortaleza,CE,2025-01-20,81,True,5300.34,bronze,394
+211,10000000211,Henrique Rocha,henrique.rocha211@example.com,(74) 92163-9655,Recife,PE,2019-02-19,64,False,1545.73,platina,674
+131,10000000131,Ana Oliveira,ana.oliveira131@example.com,(84) 95336-4453,Belo Horizonte,MG,2025-06-01,71,True,7219.59,ouro,609
+215,10000000215,Vanessa Souza,vanessa.souza215@example.com,(95) 93877-2956,Porto Alegre,RS,2019-02-21,35,True,2039.41,ouro,835
+315,10000000315,Felipe Gomes,felipe.gomes315@example.com,(27) 93639-3207,Belo Horizonte,MG,2024-09-30,23,True,366.64,ouro,484
+176,10000000176,Tiago Almeida,tiago.almeida176@example.com,(60) 99856-6435,Vitoria,ES,2023-04-22,35,True,7262.29,ouro,354
+109,10000000109,Patricia Rodrigues,patricia.rodrigues109@example.com,(84) 98218-8564,Salvador,BA,2022-02-28,66,False,14477.16,prata,441
+334,10000000334,Bruno Barbosa,bruno.barbosa334@example.com,(98) 93863-8490,Salvador,BA,2020-05-08,84,False,4392.59,bronze,312
+374,10000000374,Gabriela Rocha,gabriela.rocha374@example.com,(36) 99589-5034,Recife,PE,2021-09-19,27,False,11539.96,ouro,889
+257,10000000257,Gabriela Nascimento,gabriela.nascimento257@example.com,(13) 91145-8767,Goiania,GO,2020-06-25,40,True,2968.44,ouro,581
+117,10000000117,Otavio Rocha,otavio.rocha117@example.com,(28) 92033-8498,Goiania,GO,2019-06-01,55,True,179.0,prata,342
+351,10000000351,Joao Nascimento,joao.nascimento351@example.com,(12) 94814-2477,Rio de Janeiro,RJ,2020-09-09,19,False,2866.42,platina,619
+270,10000000270,Vanessa Souza,vanessa.souza270@example.com,(13) 91790-2897,Goiania,GO,2023-09-04,74,False,1415.72,ouro,785
+14,10000000014,Bruno Almeida,bruno.almeida14@example.com,(53) 92160-9423,Sao Paulo,SP,2021-09-01,53,True,5068.55,platina,814
+245,10000000245,Daniel Lima,daniel.lima245@example.com,(95) 95341-2493,Recife,PE,2025-02-06,67,True,5250.82,platina,678
+22,10000000022,Rafael Nascimento,rafael.nascimento22@example.com,(19) 95002-7054,Rio de Janeiro,RJ,2022-03-13,38,False,12423.05,ouro,
+231,10000000231,Mariana Pereira,mariana.pereira231@example.com,(78) 95082-9907,Recife,PE,2019-03-21,66,False,6935.11,platina,652
+251,10000000251,Patricia Rocha,patricia.rocha251@example.com,(62) 93356-7581,Belo Horizonte,MG,2019-06-08,68,False,10202.96,bronze,786
+169,10000000169,Sabrina Rocha,sabrina.rocha169@example.com,(80) 91962-9584,Rio de Janeiro,RJ,2019-05-19,27,True,11347.25,platina,440
+326,10000000326,Ana Costa,ana.costa326@example.com,(62) 96785-7474,Sao Paulo,SP,2023-07-19,43,True,10922.35,bronze,392
+185,10000000185,Gabriela Martins,gabriela.martins185@example.com,(19) 97703-9180,Porto Alegre,RS,2020-07-24,56,True,3416.57,prata,733
+335,10000000335,Mariana Santos,mariana.santos335@example.com,(44) 94066-9987,Salvador,BA,2021-12-12,48,False,6805.85,ouro,674
+272,10000000272,Daniel Lima,daniel.lima272@example.com,(74) 94254-4272,Sao Paulo,SP,2021-12-13,84,True,5047.79,platina,602
+166,10000000166,Gabriela Carvalho,gabriela.carvalho166@example.com,(47) 97236-8639,Curitiba,PR,2024-12-25,63,False,3554.21,platina,777
+163,10000000163,Felipe Dias,felipe.dias163@example.com,(39) 95927-3365,Fortaleza,CE,2024-03-11,25,True,3524.73,ouro,876
+153,10000000153,Henrique Pereira,henrique.pereira153@example.com,(88) 97121-7813,Fortaleza,CE,2025-02-27,78,True,4632.22,bronze,411
+35,10000000035,Henrique Pereira,henrique.pereira35@example.com,(24) 97965-4585,Goiania,GO,2020-12-21,84,False,278.38,prata,424
+33,10000000033,Karina Martins,karina.martins33@example.com,(38) 99375-8752,Fortaleza,CE,2020-11-26,28,False,7489.51,ouro,395
+172,10000000172,Rafael Pereira,rafael.pereira172@example.com,(78) 95135-6807,Curitiba,PR,2021-12-30,68,True,5282.3,platina,770
+224,10000000224,Bruno Gomes,bruno.gomes224@example.com,(41) 95778-5276,Goiania,GO,2022-07-14,68,False,4429.89,ouro,539
+367,10000000367,Isabela Ribeiro,isabela.ribeiro367@example.com,(61) 91003-1567,Fortaleza,CE,2022-03-11,20,True,14897.89,ouro,306
+345,10000000345,Ana Souza,ana.souza345@example.com,(52) 98801-8654,Goiania,GO,2025-01-23,52,False,1594.28,prata,767
+312,10000000312,Karina Santos,karina.santos312@example.com,(92) 95480-5314,Manaus,AM,2025-06-28,40,True,13181.9,prata,787
+370,10000000370,Tiago Santos,tiago.santos370@example.com,(15) 97251-2285,Vitoria,ES,2019-08-18,60,False,13136.78,platina,726
+93,10000000093,Joao Araujo,joao.araujo93@example.com,(17) 93549-3579,Vitoria,ES,2025-12-05,24,True,3717.59,platina,797
+332,10000000332,Henrique Ribeiro,henrique.ribeiro332@example.com,(26) 92285-9071,Rio de Janeiro,RJ,2025-11-19,18,True,12644.16,ouro,622
+216,10000000216,Isabela Costa,isabela.costa216@example.com,(45) 92934-1480,Salvador,BA,2022-10-04,72,False,7619.74,ouro,890
+327,10000000327,Sabrina Ribeiro,sabrina.ribeiro327@example.com,(46) 94707-4187,Salvador,BA,2024-02-06,69,True,13965.38,ouro,492
+143,10000000143,Felipe Martins,felipe.martins143@example.com,(56) 95331-8932,Brasilia,DF,2021-02-26,49,False,8150.34,prata,604
+49,10000000049,Patricia Rocha,patricia.rocha49@example.com,(22) 95820-4630,Fortaleza,CE,2023-07-15,49,False,9791.38,ouro,784
+297,10000000297,Karina Carvalho,karina.carvalho297@example.com,(80) 95633-1404,Sao Paulo,SP,2024-10-18,65,False,7045.47,ouro,497
+122,10000000122,Mariana Ribeiro,mariana.ribeiro122@example.com,(97) 93621-1510,Brasilia,DF,2020-08-07,74,True,1456.57,prata,675
+268,10000000268,Otavio Barbosa,otavio.barbosa268@example.com,(66) 93192-6615,Vitoria,ES,2024-06-30,63,True,2055.69,platina,319
+276,10000000276,Carla Ribeiro,carla.ribeiro276@example.com,(62) 97557-8479,Salvador,BA,2022-01-18,67,False,11898.44,prata,415
+339,10000000339,Daniel Martins,daniel.martins339@example.com,(57) 96903-5222,Manaus,AM,2022-11-10,20,False,1379.18,prata,890
+181,10000000181,Henrique Barbosa,henrique.barbosa181@example.com,(32) 93274-5405,Rio de Janeiro,RJ,2022-05-18,52,True,5008.36,ouro,813
+290,10000000290,Bruno Rodrigues,bruno.rodrigues290@example.com,(31) 95695-5105,Porto Alegre,RS,2020-08-22,25,False,2662.01,bronze,667
+293,10000000293,Carla Costa,carla.costa293@example.com,(26) 97180-1665,Rio de Janeiro,RJ,2023-10-22,53,False,1516.03,ouro,305
+104,10000000104,Karina Souza,karina.souza104@example.com,(19) 96401-2548,Goiania,GO,2025-04-04,67,False,3405.93,prata,641
+98,10000000098,Daniel Almeida,daniel.almeida98@example.com,(78) 92288-7484,Recife,PE,2022-06-24,61,True,4662.56,prata,378
+356,10000000356,Tiago Rocha,tiago.rocha356@example.com,(58) 92466-5075,Manaus,AM,2020-10-07,81,True,10132.14,ouro,361
+5,10000000005,Mariana Nascimento,mariana.nascimento5@example.com,(57) 93664-7065,Fortaleza,CE,2022-12-26,44,False,10378.21,bronze,475
+202,10000000202,Carla Carvalho,carla.carvalho202@example.com,(99) 97046-8449,Brasilia,DF,2024-06-22,59,True,12968.07,bronze,769
+222,10000000222,Ana Carvalho,ana.carvalho222@example.com,(24) 94361-9680,Manaus,AM,2021-09-02,71,False,14398.37,prata,586
+312,10000000312,Karina Santos,karina.santos312@example.com,(92) 95480-5314,Manaus,AM,2025-06-28,40,False,9631.97,ouro,379
+355,10000000355,Bruno Rodrigues,bruno.rodrigues355@example.com,(66) 96316-1246,Sao Paulo,SP,2020-11-16,53,True,5635.03,prata,309
+287,10000000287,Vanessa Araujo,vanessa.araujo287@example.com,(64) 95067-5482,Brasilia,DF,2023-06-18,61,True,11993.67,prata,506
+57,10000000057,Isabela Rodrigues,isabela.rodrigues57@example.com,(39) 93441-5352,Recife,PE,2020-08-05,27,True,2071.8,ouro,882
+184,10000000184,Patricia Almeida,patricia.almeida184@example.com,(61) 96980-2865,Salvador,BA,2025-04-28,43,True,10066.55,bronze,772
+288,10000000288,Rafael Lima,rafael.lima288@example.com,(51) 94560-4291,Manaus,AM,2021-05-08,55,False,13778.47,prata,482
+133,10000000133,Karina Ribeiro,karina.ribeiro133@example.com,(58) 99437-2739,Recife,PE,2022-07-31,48,False,1399.09,platina,553
+190,10000000190,Bruno Santos,bruno.santos190@example.com,(93) 92791-3692,Belo Horizonte,MG,2021-09-26,84,True,8054.61,ouro,873
+292,10000000292,Karina Dias,,(43) 94327-8259,Belo Horizonte,MG,2021-07-12,65,True,11530.27,prata,601
+151,10000000151,Patricia Araujo,,(60) 94858-8319,Curitiba,PR,2021-12-29,60,False,8528.14,bronze,567
+343,10000000343,Carla Rodrigues,carla.rodrigues343@example.com,(23) 92045-8752,Rio de Janeiro,RJ,2025-02-24,24,True,11449.47,bronze,406
+207,10000000207,Karina Santos,karina.santos207@example.com,(72) 92160-4751,Recife,PE,2023-04-19,29,True,1099.62,ouro,606
+262,10000000262,Eduarda Nascimento,eduarda.nascimento262@example.com,(34) 96499-2463,Manaus,AM,2021-06-29,63,True,11035.25,ouro,730
+5,10000000005,Mariana Nascimento,mariana.nascimento5@example.com,(57) 93664-7065,Fortaleza,CE,2022-12-26,44,False,10378.21,bronze,475
+46,10000000046,Lucas Martins,lucas.martins46@example.com,(33) 99548-5425,Manaus,AM,2025-11-27,79,False,6251.4,ouro,630
+177,10000000177,Henrique Oliveira,henrique.oliveira177@example.com,(89) 97499-6347,Salvador,BA,2019-05-02,52,False,7104.35,ouro,866
+76,10000000076,Felipe Rodrigues,felipe.rodrigues76@example.com,(57) 99697-9221,Rio de Janeiro,RJ,2022-01-21,39,False,13667.76,platina,602
+156,10000000156,Joao Silva,joao.silva156@example.com,(11) 94570-2196,Recife,PE,2019-07-05,72,False,10355.97,bronze,370
+154,10000000154,Lucas Oliveira,lucas.oliveira154@example.com,(81) 99281-4312,Vitoria,ES,2025-06-03,37,True,4585.82,platina,419
+163,10000000163,Felipe Dias,felipe.dias163@example.com,(39) 95927-3365,Fortaleza,CE,2024-03-11,25,False,14500.69,prata,697
+35,10000000035,Henrique Pereira,henrique.pereira35@example.com,(24) 97965-4585,Goiania,GO,2020-12-21,84,False,278.38,prata,424
+101,10000000101,Tiago Souza,tiago.souza101@example.com,(50) 98565-8404,Salvador,BA,2019-06-04,25,False,12391.3,bronze,392
+314,10000000314,Isabela Rodrigues,isabela.rodrigues314@example.com,(57) 92938-4773,Rio de Janeiro,RJ,2023-08-26,60,False,13745.01,prata,762
+200,10000000200,Isabela Dias,isabela.dias200@example.com,(48) 95740-5380,Rio de Janeiro,RJ,2024-10-08,30,True,14422.97,platina,360
+150,10000000150,Ana Araujo,ana.araujo150@example.com,(35) 93875-7643,Porto Alegre,RS,2023-10-18,83,False,844.44,bronze,489
+336,10000000336,Nelson Rodrigues,nelson.rodrigues336@example.com,(58) 96981-7563,Recife,PE,2022-02-19,75,True,8356.85,prata,402
+232,10000000232,Rafael Araujo,rafael.araujo232@example.com,(14) 96224-4588,Recife,PE,2019-05-01,53,True,12034.14,platina,842
+157,10000000157,Patricia Souza,patricia.souza157@example.com,(28) 97887-7135,Porto Alegre,RS,2023-04-16,75,True,4670.33,platina,318
+76,10000000076,Felipe Rodrigues,felipe.rodrigues76@example.com,(57) 99697-9221,Rio de Janeiro,RJ,2022-01-21,39,False,13667.76,platina,602
+1,10000000001,Daniel Silva,daniel.silva1@example.com,(39) 93286-2679,Manaus,AM,2025-02-11,29,False,-7.37,bronze,523
+72,10000000072,Eduarda Almeida,eduarda.almeida72@example.com,(69) 95183-1153,Fortaleza,CE,2024-03-20,54,True,644.86,ouro,606
+112,10000000112,Karina Santos,karina.santos112@example.com,(29) 93254-1627,Manaus,AM,2022-03-21,78,True,11262.04,platina,759
+47,10000000047,Carla Nascimento,carla.nascimento47@example.com,(70) 97209-6511,Fortaleza,CE,2019-04-28,81,False,2318.52,prata,663
+32,10000000032,Sabrina Pereira,sabrina.pereira32@example.com,(59) 93851-5930,Curitiba,PR,2023-07-22,18,False,3947.16,platina,893
+254,10000000254,Rafael Silva,rafael.silva254@example.com,(36) 91944-5087,Rio de Janeiro,RJ,2019-05-16,76,True,13729.48,prata,580
+144,10000000144,Gabriela Rocha,gabriela.rocha144@example.com,(82) 95480-5715,Salvador,BA,2020-05-14,66,False,12531.46,ouro,847
+195,10000000195,Sabrina Costa,sabrina.costa195@example.com,(47) 93298-4065,Brasilia,DF,2022-07-12,75,True,12915.59,bronze,796
+56,10000000056,Ana Gomes,ana.gomes56@example.com,(71) 95771-1534,Fortaleza,CE,2021-08-06,54,False,10396.31,platina,372
+36,10000000036,Otavio Barbosa,otavio.barbosa36@example.com,(67) 99270-7991,Brasilia,DF,2025-02-22,75,True,11026.66,platina,760
+340,10000000340,Sabrina Costa,sabrina.costa340@example.com,(97) 99363-8987,Porto Alegre,RS,2024-01-05,28,False,9011.79,platina,448
+158,10000000158,Sabrina Carvalho,sabrina.carvalho158@example.com,(39) 91056-1372,Brasilia,DF,2022-05-07,77,False,7744.97,prata,553
+91,10000000091,Nelson Dias,nelson.dias91@example.com,(93) 91430-5381,Vitoria,ES,2019-04-29,41,False,10391.83,ouro,647
+10,10000000010,Isabela Barbosa,isabela.barbosa10@example.com,(24) 95889-9317,Rio de Janeiro,RJ,2025-10-30,43,True,5295.66,prata,852
+103,10000000103,Karina Oliveira,karina.oliveira103@example.com,(16) 95059-8172,Brasilia,DF,2023-12-05,85,True,5140.42,ouro,696
+337,10000000337,Henrique Dias,henrique.dias337@example.com,(36) 93389-3450,Recife,PE,2024-04-21,19,True,6033.57,prata,829
+156,10000000156,Joao Silva,joao.silva156@example.com,(11) 94570-2196,Recife,PE,2019-07-05,72,False,11491.99,ouro,470
+238,10000000238,Joao Pereira,joao.pereira238@example.com,(84) 97415-1530,Rio de Janeiro,RJ,2021-01-15,58,True,9414.52,bronze,808
+170,10000000170,Henrique Oliveira,henrique.oliveira170@example.com,(38) 99285-8471,Manaus,AM,2023-03-09,25,False,9718.91,bronze,306
+333,10000000333,Tiago Nascimento,tiago.nascimento333@example.com,(76) 95591-7518,Fortaleza,CE,2021-06-28,34,True,5491.11,platina,623
+356,10000000356,Tiago Rocha,tiago.rocha356@example.com,(58) 92466-5075,Manaus,AM,2020-10-07,81,True,10132.14,ouro,361
+316,10000000316,Mariana Silva,mariana.silva316@example.com,(47) 92404-4548,Manaus,AM,2024-01-14,78,True,14381.75,prata,638
+40,10000000040,Mariana Araujo,mariana.araujo40@example.com,(62) 93704-8657,Goiania,GO,2020-06-06,21,False,8674.34,bronze,385
+89,10000000089,Lucas Pereira,lucas.pereira89@example.com,(82) 96400-3002,Brasilia,DF,2023-08-10,63,False,12955.43,bronze,594
+121,10000000121,Nelson Costa,nelson.costa121@example.com,(68) 91693-6776,Manaus,AM,2025-11-23,73,False,9411.77,bronze,376
+279,10000000279,Henrique Rocha,henrique.rocha279@example.com,(93) 97305-3435,Salvador,BA,2025-04-05,24,True,9472.68,prata,817
+176,10000000176,Tiago Almeida,tiago.almeida176@example.com,(60) 99856-6435,Vitoria,ES,2023-04-22,35,True,7262.29,ouro,354
+265,10000000265,Felipe Araujo,felipe.araujo265@example.com,(68) 95481-4430,Goiania,GO,2020-11-21,38,True,11359.98,bronze,598
+223,10000000223,Henrique Barbosa,henrique.barbosa223@example.com,(58) 98511-2391,Recife,PE,2025-07-06,30,True,9376.84,platina,376
+221,10000000221,Tiago Rocha,tiago.rocha221@example.com,(80) 95016-3466,Curitiba,PR,2019-01-27,70,True,3111.46,ouro,309
+373,10000000373,Carla Rocha,carla.rocha373@example.com,(81) 97540-5301,Vitoria,ES,2019-12-15,69,False,11494.29,prata,438
+107,10000000107,Eduarda Pereira,eduarda.pereira107@example.com,(23) 99317-9843,Sao Paulo,SP,2024-11-26,22,False,13084.09,prata,685
+175,10000000175,Carla Nascimento,carla.nascimento175@example.com,(15) 93938-6152,Brasilia,DF,2019-03-06,44,True,11159.94,platina,378
+242,10000000242,Carla Dias,carla.dias242@example.com,(89) 98909-1507,Sao Paulo,SP,2023-11-02,39,False,1935.11,bronze,639
+281,10000000281,Carla Martins,carla.martins281@example.com,(68) 92442-9166,Fortaleza,CE,2024-01-06,58,True,14700.4,bronze,405
+247,10000000247,Mariana Barbosa,mariana.barbosa247@example.com,(98) 98779-4860,Recife,PE,2024-05-04,56,True,5619.47,bronze,814
+82,10000000082,Gabriela Silva,gabriela.silva82@example.com,(42) 93063-4362,Belo Horizonte,MG,2019-10-09,44,True,12102.32,prata,636
+281,10000000281,Carla Martins,carla.martins281@example.com,(68) 92442-9166,Fortaleza,CE,2024-01-06,58,True,14700.4,bronze,405
+125,10000000125,Joao Rocha,joao.rocha125@example.com,(20) 98406-3828,Curitiba,PR,2023-12-29,29,False,9851.52,bronze,863
+318,10000000318,Rafael Barbosa,rafael.barbosa318@example.com,(30) 92577-3906,Goiania,GO,2024-05-03,22,True,944.44,prata,852
+123,10000000123,Tiago Souza,tiago.souza123@example.com,(68) 97077-7095,Vitoria,ES,2023-12-24,27,True,7706.63,platina,621
+212,10000000212,Felipe Rocha,,(19) 91225-5295,Sao Paulo,SP,2021-06-02,23,True,14204.54,platina,818
+303,10000000303,Sabrina Pereira,,(84) 97456-9800,Sao Paulo,SP,2025-02-20,28,False,2755.82,ouro,516
+206,10000000206,Joao Almeida,joao.almeida206@example.com,(23) 91017-4496,Recife,PE,2024-05-07,27,True,8702.03,platina,
+349,10000000349,Henrique Nascimento,henrique.nascimento349@example.com,(41) 99464-5454,Sao Paulo,SP,2022-03-12,52,False,2414.01,bronze,486
+93,10000000093,Joao Araujo,joao.araujo93@example.com,(17) 93549-3579,Vitoria,ES,2025-12-05,24,True,1322.09,prata,303
+155,10000000155,Tiago Rocha,tiago.rocha155@example.com,(68) 91911-8429,Sao Paulo,SP,2020-06-24,83,False,6580.38,bronze,872
+23,10000000023,Sabrina Lima,sabrina.lima23@example.com,(28) 95333-2891,Goiania,GO,2020-03-14,37,False,3867.22,prata,651
+333,10000000333,Tiago Nascimento,tiago.nascimento333@example.com,(76) 95591-7518,Fortaleza,CE,2021-06-28,34,True,7648.9,platina,789
+285,10000000285,Mariana Rodrigues,mariana.rodrigues285@example.com,(35) 96536-2765,Fortaleza,CE,2023-08-25,23,True,11468.25,platina,768
+192,10000000192,Gabriela Nascimento,gabriela.nascimento192@example.com,(19) 92667-9796,Manaus,AM,2021-02-04,64,False,2554.65,bronze,568
+248,10000000248,Rafael Pereira,rafael.pereira248@example.com,(68) 93832-3738,Sao Paulo,SP,2021-05-17,42,True,161.48,bronze,745
+208,10000000208,Eduarda Pereira,eduarda.pereira208@example.com,(12) 93688-8210,Sao Paulo,SP,2022-12-09,45,True,13758.36,platina,522
+199,10000000199,Daniel Almeida,daniel.almeida199@example.com,(86) 96744-8015,Curitiba,PR,2020-11-10,35,True,12109.71,bronze,883
+261,10000000261,Tiago Rodrigues,tiago.rodrigues261@example.com,(39) 99759-8794,Salvador,BA,2023-01-08,82,False,12604.0,prata,600
+66,10000000066,Patricia Ribeiro,patricia.ribeiro66@example.com,(80) 97180-8460,Salvador,BA,2022-08-11,42,True,8362.86,prata,
+295,10000000295,Felipe Barbosa,felipe.barbosa295@example.com,(31) 97814-9897,Sao Paulo,SP,2025-01-08,69,True,4915.75,prata,639
+310,10000000310,Rafael Oliveira,rafael.oliveira310@example.com,(12) 94913-3717,Recife,PE,2024-10-06,35,False,1967.95,prata,795
+179,10000000179,Karina Ribeiro,karina.ribeiro179@example.com,(50) 98286-6896,Sao Paulo,SP,2022-01-09,31,True,853.11,platina,759
+145,10000000145,Carla Ribeiro,carla.ribeiro145@example.com,(72) 94505-4310,Fortaleza,CE,2025-01-15,52,False,1627.73,prata,548
+131,10000000131,Ana Oliveira,ana.oliveira131@example.com,(84) 95336-4453,Belo Horizonte,MG,2025-06-01,71,True,7219.59,ouro,609
+237,10000000237,Joao Araujo,joao.araujo237@example.com,(66) 98982-6198,Rio de Janeiro,RJ,2020-12-14,63,True,9815.74,prata,687
+246,10000000246,Bruno Nascimento,bruno.nascimento246@example.com,(39) 95400-2009,Fortaleza,CE,2020-09-11,30,True,9856.19,platina,532
+336,10000000336,Nelson Rodrigues,nelson.rodrigues336@example.com,(58) 96981-7563,Recife,PE,2022-02-19,75,True,8356.85,prata,402
+58,10000000058,Otavio Santos,otavio.santos58@example.com,(62) 95460-9199,Fortaleza,CE,2025-01-20,81,False,746.85,bronze,742
+244,10000000244,Ana Gomes,ana.gomes244@example.com,(95) 98869-4271,Sao Paulo,SP,2020-02-02,21,True,2147.9,ouro,383
+34,10000000034,Henrique Lima,henrique.lima34@example.com,(29) 91400-1757,Curitiba,PR,2021-09-29,78,True,6558.95,prata,693
+16,10000000016,Karina Santos,karina.santos16@example.com,(79) 98350-3296,Curitiba,PR,2023-09-25,41,False,6670.74,bronze,753
+250,10000000250,Vanessa Barbosa,vanessa.barbosa250@example.com,(30) 93428-2641,Recife,PE,2020-03-08,30,False,12945.87,ouro,720
+233,10000000233,Tiago Almeida,tiago.almeida233@example.com,(95) 94951-5366,Rio de Janeiro,RJ,2024-12-25,25,True,8423.23,platina,663
+167,10000000167,Patricia Araujo,patricia.araujo167@example.com,(63) 91749-4625,Curitiba,PR,2020-08-20,20,False,8076.33,platina,602
+170,10000000170,Henrique Oliveira,henrique.oliveira170@example.com,(38) 99285-8471,Manaus,AM,2023-03-09,25,False,9718.91,bronze,306
+341,10000000341,Karina Gomes,karina.gomes341@example.com,(62) 92168-2296,Goiania,GO,2020-10-25,61,True,4358.97,ouro,573
+29,10000000029,Rafael Carvalho,rafael.carvalho29@example.com,(79) 96425-1452,Goiania,GO,2020-04-17,51,False,12444.14,ouro,868
+94,10000000094,Nelson Nascimento,nelson.nascimento94@example.com,(25) 96655-8043,Curitiba,PR,2020-03-30,54,False,7667.48,ouro,346
+105,10000000105,Eduarda Ribeiro,eduarda.ribeiro105@example.com,(95) 97421-3112,Porto Alegre,RS,2025-09-03,28,False,8163.29,ouro,430
+187,10000000187,Lucas Costa,lucas.costa187@example.com,(83) 97547-6432,Goiania,GO,2023-10-30,31,True,1028.4,prata,822
+133,10000000133,Karina Ribeiro,karina.ribeiro133@example.com,(58) 99437-2739,Recife,PE,2022-07-31,48,False,1399.09,platina,553
+57,10000000057,Isabela Rodrigues,isabela.rodrigues57@example.com,(39) 93441-5352,Recife,PE,2020-08-05,27,True,2071.8,ouro,882
+107,10000000107,Eduarda Pereira,eduarda.pereira107@example.com,(23) 99317-9843,Sao Paulo,SP,2024-11-26,22,False,8449.66,ouro,367
+115,10000000115,Nelson Costa,nelson.costa115@example.com,(78) 96908-2108,Goiania,GO,2024-11-24,82,True,5552.03,platina,344
+119,10000000119,Lucas Gomes,lucas.gomes119@example.com,(60) 96554-4060,Recife,PE,2024-07-25,81,False,13826.81,ouro,384
+241,10000000241,Tiago Almeida,tiago.almeida241@example.com,(15) 95831-1328,Rio de Janeiro,RJ,2022-07-29,51,True,650.11,prata,684
+58,10000000058,Otavio Santos,otavio.santos58@example.com,(62) 95460-9199,Fortaleza,CE,2025-01-20,81,False,746.85,bronze,742
+364,10000000364,Rafael Santos,rafael.santos364@example.com,(79) 97313-4104,Sao Paulo,SP,2021-03-02,85,True,8335.43,prata,871
+330,10000000330,Lucas Barbosa,,(44) 95067-5706,Brasilia,DF,2020-01-16,69,False,678.45,prata,787
+351,10000000351,Joao Nascimento,joao.nascimento351@example.com,(12) 94814-2477,Rio de Janeiro,RJ,2020-09-09,19,False,2866.42,platina,619
+162,10000000162,Tiago Costa,tiago.costa162@example.com,(82) 99120-1768,Goiania,GO,2022-11-11,66,False,10502.52,ouro,388
+234,10000000234,Felipe Costa,felipe.costa234@example.com,(56) 91462-6761,Curitiba,PR,2025-05-14,36,True,12468.8,platina,855
+50,10000000050,Lucas Gomes,lucas.gomes50@example.com,(56) 98434-5438,Manaus,AM,2022-06-09,50,True,1370.17,prata,623
+82,10000000082,Gabriela Silva,gabriela.silva82@example.com,(42) 93063-4362,Belo Horizonte,MG,2019-10-09,44,True,5369.52,platina,474
+358,10000000358,Bruno Rocha,bruno.rocha358@example.com,(48) 99892-9029,Manaus,AM,2021-02-16,41,False,4517.05,platina,581
+48,10000000048,Karina Nascimento,karina.nascimento48@example.com,(46) 91166-9464,Vitoria,ES,2021-02-21,28,True,10661.16,platina,868
+107,10000000107,Eduarda Pereira,eduarda.pereira107@example.com,(23) 99317-9843,Sao Paulo,SP,2024-11-26,22,False,11893.25,platina,346
+291,10000000291,Daniel Dias,daniel.dias291@example.com,(82) 97371-4892,Curitiba,PR,2024-09-23,54,True,13860.51,platina,726
+239,10000000239,Carla Almeida,carla.almeida239@example.com,(32) 92453-6500,Salvador,BA,2024-01-04,19,False,2750.11,bronze,658
+41,10000000041,Eduarda Martins,eduarda.martins41@example.com,(59) 96363-4467,Rio de Janeiro,RJ,2024-02-06,59,False,11299.06,platina,584
+274,10000000274,Rafael Oliveira,rafael.oliveira274@example.com,(43) 94787-8483,Manaus,AM,2022-04-27,51,False,276.24,prata,340
+195,10000000195,Sabrina Costa,sabrina.costa195@example.com,(47) 93298-4065,Brasilia,DF,2022-07-12,75,True,12214.1,platina,599
+63,10000000063,Joao Martins,joao.martins63@example.com,(14) 94920-3594,Manaus,AM,2022-06-26,19,False,10266.6,ouro,839
+102,10000000102,Rafael Carvalho,rafael.carvalho102@example.com,(16) 98368-4084,Fortaleza,CE,2022-08-09,78,True,14344.7,platina,405
+290,10000000290,Bruno Rodrigues,bruno.rodrigues290@example.com,(31) 95695-5105,Porto Alegre,RS,2020-08-22,25,True,13005.23,prata,448
+270,10000000270,Vanessa Souza,vanessa.souza270@example.com,(13) 91790-2897,Goiania,GO,2023-09-04,74,False,1415.72,ouro,785
+183,10000000183,Mariana Araujo,mariana.araujo183@example.com,(94) 93230-5922,Fortaleza,CE,2022-08-06,43,False,4369.84,platina,626
+316,10000000316,Mariana Silva,mariana.silva316@example.com,(47) 92404-4548,Manaus,AM,2024-01-14,78,False,2143.79,platina,446
+229,10000000229,Karina Santos,karina.santos229@example.com,(17) 93752-8096,Belo Horizonte,MG,2023-06-06,81,True,5432.31,platina,476
+359,10000000359,Vanessa Dias,vanessa.dias359@example.com,(30) 98362-5844,Rio de Janeiro,RJ,2021-12-14,64,False,-488.84,platina,489
+354,10000000354,Gabriela Rocha,gabriela.rocha354@example.com,(50) 96293-3598,Recife,PE,2019-06-22,84,True,3426.35,ouro,503
+323,10000000323,Felipe Santos,felipe.santos323@example.com,(54) 91852-3633,Curitiba,PR,2023-05-13,18,True,12260.46,platina,745
+304,10000000304,Rafael Pereira,rafael.pereira304@example.com,(89) 95140-4183,Rio de Janeiro,RJ,2020-04-14,41,True,12696.51,platina,862
+306,10000000306,Otavio Araujo,otavio.araujo306@example.com,(99) 93496-6971,Vitoria,ES,2022-07-19,72,True,-425.11,prata,526
+357,10000000357,Eduarda Dias,eduarda.dias357@example.com,(40) 96189-6690,Sao Paulo,SP,2023-12-02,42,True,10183.37,ouro,437
+92,10000000092,Felipe Pereira,felipe.pereira92@example.com,(19) 93324-1502,Vitoria,ES,2020-01-11,85,True,5331.01,platina,649
+201,10000000201,Eduarda Pereira,eduarda.pereira201@example.com,(52) 95055-7434,Curitiba,PR,2024-06-27,36,False,9231.1,platina,762
+219,10000000219,Nelson Araujo,nelson.araujo219@example.com,(84) 97108-2956,Porto Alegre,RS,2024-08-18,24,True,2959.37,bronze,710
+365,10000000365,Nelson Santos,nelson.santos365@example.com,(97) 98515-7997,Goiania,GO,2020-03-02,39,False,295.31,ouro,756
+28,10000000028,Otavio Ribeiro,otavio.ribeiro28@example.com,(40) 94652-1387,Porto Alegre,RS,2021-03-02,69,False,3818.35,bronze,585
+197,10000000197,Isabela Almeida,isabela.almeida197@example.com,(69) 99115-9369,Brasilia,DF,2020-04-08,32,False,11514.25,ouro,855
+55,10000000055,Joao Gomes,joao.gomes55@example.com,(18) 92625-4404,Porto Alegre,RS,2021-05-14,51,True,1934.38,prata,865
+103,10000000103,Karina Oliveira,karina.oliveira103@example.com,(16) 95059-8172,Brasilia,DF,2023-12-05,85,True,5140.42,ouro,696
+346,10000000346,Tiago Gomes,tiago.gomes346@example.com,(79) 96073-6688,Brasilia,DF,2024-05-26,47,True,6348.83,ouro,722
+242,10000000242,Carla Dias,carla.dias242@example.com,(89) 98909-1507,Sao Paulo,SP,2023-11-02,39,False,1935.11,bronze,639
+15,10000000015,Henrique Rocha,henrique.rocha15@example.com,(23) 98062-6804,Recife,PE,2023-10-01,70,False,12889.47,bronze,400
+67,10000000067,Patricia Carvalho,patricia.carvalho67@example.com,(94) 93492-9115,Recife,PE,2019-06-01,34,False,12980.35,platina,402
+26,10000000026,Joao Ribeiro,joao.ribeiro26@example.com,(37) 95088-2684,Belo Horizonte,MG,2022-12-19,70,True,13849.34,prata,466
+228,10000000228,Henrique Pereira,henrique.pereira228@example.com,(58) 92376-5240,Curitiba,PR,2019-11-04,20,True,2565.13,platina,431
+277,10000000277,Bruno Costa,bruno.costa277@example.com,(86) 98908-8178,Sao Paulo,SP,2021-01-12,66,False,8976.06,prata,794
+174,10000000174,Carla Rocha,carla.rocha174@example.com,(53) 92562-9653,Recife,PE,2019-06-24,47,True,13469.73,platina,
+314,10000000314,Isabela Rodrigues,isabela.rodrigues314@example.com,(57) 92938-4773,Rio de Janeiro,RJ,2023-08-26,60,True,6963.51,platina,790
+8,10000000008,Tiago Carvalho,tiago.carvalho8@example.com,(28) 99348-9085,Salvador,BA,2020-01-08,24,True,13844.24,platina,507
+37,10000000037,Henrique Nascimento,henrique.nascimento37@example.com,(41) 95499-8206,Brasilia,DF,2019-11-14,54,True,3711.58,ouro,853
+88,10000000088,Daniel Araujo,daniel.araujo88@example.com,(43) 97132-3500,Recife,PE,2024-04-26,26,True,12392.46,bronze,742
+126,10000000126,Joao Costa,joao.costa126@example.com,(92) 93852-6922,Manaus,AM,2024-09-14,46,True,14769.55,prata,542
+294,10000000294,Eduarda Souza,eduarda.souza294@example.com,(87) 91833-5934,Rio de Janeiro,RJ,2024-07-02,63,True,11652.49,ouro,838
+146,10000000146,Rafael Almeida,rafael.almeida146@example.com,(23) 97771-6411,Goiania,GO,2024-04-18,30,True,-419.69,prata,716
+343,10000000343,Carla Rodrigues,carla.rodrigues343@example.com,(23) 92045-8752,Rio de Janeiro,RJ,2025-02-24,24,True,11449.47,bronze,406
+361,10000000361,Karina Santos,karina.santos361@example.com,(19) 91717-3126,Sao Paulo,SP,2021-01-01,22,True,1159.36,prata,
+73,10000000073,Nelson Nascimento,nelson.nascimento73@example.com,(36) 97302-8916,Fortaleza,CE,2020-03-12,48,False,8364.8,ouro,
+139,10000000139,Eduarda Barbosa,eduarda.barbosa139@example.com,(89) 96218-3662,Rio de Janeiro,RJ,2023-05-29,56,False,7363.38,platina,876
+335,10000000335,Mariana Santos,mariana.santos335@example.com,(44) 94066-9987,Salvador,BA,2021-12-12,48,True,1647.94,prata,616
+282,10000000282,Bruno Dias,,(22) 95990-9328,Brasilia,DF,2025-04-22,44,False,14230.5,ouro,355
+180,10000000180,Rafael Gomes,,(56) 92524-6315,Sao Paulo,SP,2023-04-27,19,False,5914.06,bronze,872
+278,10000000278,Daniel Gomes,,(44) 96148-1202,Fortaleza,CE,2024-11-19,46,False,7546.05,bronze,743
+100,10000000100,Carla Costa,carla.costa100@example.com,(83) 98354-6295,Goiania,GO,2022-07-18,37,False,-475.5,bronze,420
+13,10000000013,Lucas Martins,lucas.martins13@example.com,(42) 94681-2049,Brasilia,DF,2022-10-16,20,False,2272.62,prata,392
+264,10000000264,Nelson Souza,nelson.souza264@example.com,(36) 96614-7704,Rio de Janeiro,RJ,2025-05-21,76,True,4403.94,prata,382
+287,10000000287,Vanessa Araujo,vanessa.araujo287@example.com,(64) 95067-5482,Brasilia,DF,2023-06-18,61,False,6519.11,prata,441
+319,10000000319,Nelson Barbosa,nelson.barbosa319@example.com,(16) 99680-8028,Recife,PE,2021-07-28,79,False,4933.03,bronze,735
+8,10000000008,Tiago Carvalho,tiago.carvalho8@example.com,(28) 99348-9085,Salvador,BA,2020-01-08,24,True,1869.04,prata,732
+59,10000000059,Vanessa Nascimento,vanessa.nascimento59@example.com,(97) 91339-5415,Belo Horizonte,MG,2025-06-18,23,True,6792.76,platina,584
+141,10000000141,Felipe Barbosa,felipe.barbosa141@example.com,(59) 93421-4968,Goiania,GO,2019-05-10,32,True,-206.47,ouro,728
+81,10000000081,Henrique Ribeiro,henrique.ribeiro81@example.com,(58) 99920-6876,Sao Paulo,SP,2019-09-06,68,False,2442.03,bronze,765
+77,10000000077,Karina Santos,karina.santos77@example.com,(29) 94696-7511,Fortaleza,CE,2025-04-01,64,True,11755.57,bronze,570
+140,10000000140,Ana Ribeiro,ana.ribeiro140@example.com,(64) 96040-1436,Salvador,BA,2025-09-10,78,False,14489.6,prata,352
+61,10000000061,Patricia Lima,patricia.lima61@example.com,(81) 91601-8451,Goiania,GO,2019-12-27,58,False,4510.74,platina,826
+344,10000000344,Eduarda Oliveira,eduarda.oliveira344@example.com,(60) 96068-4757,Goiania,GO,2021-10-10,54,False,9210.45,prata,839
+226,10000000226,Otavio Nascimento,otavio.nascimento226@example.com,(98) 95984-1660,Sao Paulo,SP,2021-05-30,59,True,913.8,prata,664
+12,10000000012,Carla Dias,carla.dias12@example.com,(71) 93705-5342,Rio de Janeiro,RJ,2024-12-01,72,True,13898.16,prata,619
+164,10000000164,Gabriela Araujo,gabriela.araujo164@example.com,(68) 97079-2514,Goiania,GO,2025-01-02,42,True,3661.15,bronze,374
+273,10000000273,Sabrina Rocha,sabrina.rocha273@example.com,(72) 96416-4842,Curitiba,PR,2019-01-12,19,True,13556.64,platina,452
+142,10000000142,Gabriela Gomes,gabriela.gomes142@example.com,(71) 92020-3262,Brasilia,DF,2024-10-25,44,False,14970.9,platina,838
+147,10000000147,Patricia Rocha,patricia.rocha147@example.com,(47) 96262-5676,Goiania,GO,2019-08-31,29,True,7794.86,bronze,479
+99,10000000099,Daniel Barbosa,daniel.barbosa99@example.com,(55) 96752-3419,Brasilia,DF,2021-08-25,31,True,3467.51,prata,456
+103,10000000103,Karina Oliveira,karina.oliveira103@example.com,(16) 95059-8172,Brasilia,DF,2023-12-05,85,True,5140.42,ouro,696
+165,10000000165,Tiago Dias,tiago.dias165@example.com,(53) 95967-1251,Curitiba,PR,2021-05-17,42,True,11076.63,platina,548
+108,10000000108,Felipe Costa,felipe.costa108@example.com,(63) 96968-4891,Manaus,AM,2023-12-25,54,False,3127.05,prata,616
+328,10000000328,Carla Barbosa,carla.barbosa328@example.com,(25) 99409-5222,Porto Alegre,RS,2025-01-12,50,False,14473.86,platina,549
+22,10000000022,Rafael Nascimento,rafael.nascimento22@example.com,(19) 95002-7054,Rio de Janeiro,RJ,2022-03-13,38,False,13105.59,prata,340
+8,10000000008,Tiago Carvalho,tiago.carvalho8@example.com,(28) 99348-9085,Salvador,BA,2020-01-08,24,True,1869.04,prata,732
+296,10000000296,Joao Rodrigues,joao.rodrigues296@example.com,(82) 91144-2879,Vitoria,ES,2022-11-18,75,True,13519.7,prata,340
+12,10000000012,Carla Dias,carla.dias12@example.com,(71) 93705-5342,Rio de Janeiro,RJ,2024-12-01,72,True,13898.16,prata,619
+335,10000000335,Mariana Santos,mariana.santos335@example.com,(44) 94066-9987,Salvador,BA,2021-12-12,48,True,4909.81,prata,891
+44,10000000044,Daniel Silva,daniel.silva44@example.com,(59) 97498-4249,Porto Alegre,RS,2019-11-08,49,True,10306.49,ouro,423
+338,10000000338,Karina Rocha,karina.rocha338@example.com,(83) 91781-7527,Porto Alegre,RS,2020-02-10,38,True,2839.74,ouro,787
+157,10000000157,Patricia Souza,patricia.souza157@example.com,(28) 97887-7135,Porto Alegre,RS,2023-04-16,75,False,5322.51,prata,656
+267,10000000267,Ana Almeida,ana.almeida267@example.com,(55) 96113-3112,Curitiba,PR,2020-02-25,67,False,2088.81,bronze,605
+53,10000000053,Tiago Lima,tiago.lima53@example.com,(54) 94020-1841,Fortaleza,CE,2021-10-31,79,True,12242.79,platina,803
+24,10000000024,Isabela Barbosa,isabela.barbosa24@example.com,(17) 92512-7939,Fortaleza,CE,2022-02-07,23,True,4670.13,prata,568
+34,10000000034,Henrique Lima,henrique.lima34@example.com,(29) 91400-1757,Curitiba,PR,2021-09-29,78,False,2244.71,platina,632
+240,10000000240,Daniel Silva,daniel.silva240@example.com,(64) 93725-7783,Belo Horizonte,MG,2024-07-12,66,False,7963.37,bronze,790
+171,10000000171,Nelson Silva,nelson.silva171@example.com,(46) 99777-5697,Belo Horizonte,MG,2019-03-12,82,False,11995.6,prata,409
+45,10000000045,Tiago Souza,tiago.souza45@example.com,(95) 97071-2129,Salvador,BA,2024-09-03,61,True,12668.42,platina,408
+322,10000000322,Sabrina Rocha,sabrina.rocha322@example.com,(82) 98925-5157,Rio de Janeiro,RJ,2022-06-10,62,False,6639.58,ouro,723
+305,10000000305,Carla Nascimento,carla.nascimento305@example.com,(85) 98982-6420,Sao Paulo,SP,2023-01-02,34,True,1050.7,bronze,498
+340,10000000340,Sabrina Costa,sabrina.costa340@example.com,(97) 99363-8987,Porto Alegre,RS,2024-01-05,28,False,9011.79,platina,448
+352,10000000352,Patricia Ribeiro,patricia.ribeiro352@example.com,(15) 96410-2314,Fortaleza,CE,2020-08-21,25,False,11522.62,bronze,856
+23,10000000023,Sabrina Lima,sabrina.lima23@example.com,(28) 95333-2891,Goiania,GO,2020-03-14,37,False,3867.22,prata,651
+160,10000000160,Bruno Almeida,,(67) 94839-9843,Manaus,AM,2021-06-08,25,True,7310.39,ouro,539
+3,10000000003,Karina Nascimento,karina.nascimento3@example.com,(54) 92674-2519,Rio de Janeiro,RJ,2023-04-06,30,False,12636.16,ouro,344
+60,10000000060,Tiago Gomes,tiago.gomes60@example.com,(22) 98700-6700,Goiania,GO,2023-07-31,60,False,9887.07,prata,637
+268,10000000268,Otavio Barbosa,otavio.barbosa268@example.com,(66) 93192-6615,Vitoria,ES,2024-06-30,63,True,2055.69,platina,319
+116,10000000116,Lucas Nascimento,,(19) 96649-4950,Manaus,AM,2020-02-29,60,True,1851.48,platina,389
+366,10000000366,Vanessa Martins,vanessa.martins366@example.com,(81) 96319-7090,Salvador,BA,2023-08-16,73,False,8930.41,prata,684
+199,10000000199,Daniel Almeida,daniel.almeida199@example.com,(86) 96744-8015,Curitiba,PR,2020-11-10,35,True,12109.71,bronze,883
+236,10000000236,Felipe Araujo,,(86) 93320-2817,Belo Horizonte,MG,2024-11-25,64,True,5290.66,platina,900
+19,10000000019,Sabrina Souza,sabrina.souza19@example.com,(17) 98811-9238,Manaus,AM,2024-12-15,38,True,14392.07,bronze,490
+371,10000000371,Daniel Almeida,daniel.almeida371@example.com,(88) 91187-7266,Manaus,AM,2019-08-10,57,True,4449.41,prata,634
+106,10000000106,Rafael Oliveira,rafael.oliveira106@example.com,(76) 96928-1298,Goiania,GO,2023-01-25,57,True,14243.12,ouro,797
+68,10000000068,Otavio Silva,otavio.silva68@example.com,(94) 93529-2225,Manaus,AM,2024-04-07,51,False,9160.52,platina,382
+347,10000000347,Joao Silva,joao.silva347@example.com,(28) 96634-5698,Belo Horizonte,MG,2024-04-05,19,False,14177.84,platina,
+265,10000000265,Felipe Araujo,felipe.araujo265@example.com,(68) 95481-4430,Goiania,GO,2020-11-21,38,False,11670.77,bronze,432
+108,10000000108,Felipe Costa,felipe.costa108@example.com,(63) 96968-4891,Manaus,AM,2023-12-25,54,True,10285.36,bronze,885
+31,10000000031,Sabrina Rodrigues,sabrina.rodrigues31@example.com,(96) 96409-6143,Salvador,BA,2020-05-25,56,False,9836.84,ouro,712
+51,10000000051,Sabrina Costa,sabrina.costa51@example.com,(72) 95530-9595,Curitiba,PR,2025-09-10,54,True,12405.74,ouro,532
+269,10000000269,Eduarda Rodrigues,,(75) 93768-3017,Manaus,AM,2023-02-10,22,True,13598.22,platina,878
+231,10000000231,Mariana Pereira,mariana.pereira231@example.com,(78) 95082-9907,Recife,PE,2019-03-21,66,False,6935.11,platina,652
+74,10000000074,Mariana Nascimento,mariana.nascimento74@example.com,(98) 91803-9138,Belo Horizonte,MG,2022-03-18,47,False,2894.57,prata,556
+168,10000000168,Karina Almeida,karina.almeida168@example.com,(42) 99180-6530,Recife,PE,2021-11-20,80,False,6642.85,ouro,473
+108,10000000108,Felipe Costa,felipe.costa108@example.com,(63) 96968-4891,Manaus,AM,2023-12-25,54,False,3127.05,prata,616
+159,10000000159,Eduarda Nascimento,eduarda.nascimento159@example.com,(25) 91527-7868,Curitiba,PR,2025-11-23,20,True,2694.27,bronze,334
+269,10000000269,Eduarda Rodrigues,,(75) 93768-3017,Manaus,AM,2023-02-10,22,False,13086.43,ouro,847
+163,10000000163,Felipe Dias,felipe.dias163@example.com,(39) 95927-3365,Fortaleza,CE,2024-03-11,25,True,551.12,bronze,625
+120,10000000120,Carla Gomes,carla.gomes120@example.com,(34) 99937-5813,Vitoria,ES,2022-08-08,31,True,4582.76,ouro,613

@@ -54,7 +54,7 @@ def test_correctly_removing_duplicates_based_on_keys():
     "col4": [True, False, True, False, True]
     })
     assert_frame_equal(pipe.deduplicate(df_test) , df_test) #Nenhuma linha é 100% igual e portanto não deve ser deletada
-    assert_frame_equal(pipe.deduplicate(df_test, ['col1','col3']) , df1.drop(1)) # Neste caso é preciso dropar a segunda linha
+    assert_frame_equal(pipe.deduplicate(df_test, ['col1','col3']) , df_test.drop(1)) # Neste caso é preciso dropar a segunda linha
 
 for f in os.listdir(golden_datasets_folder):
     df = pd.read_csv('/'.join([golden_datasets_folder,f]))

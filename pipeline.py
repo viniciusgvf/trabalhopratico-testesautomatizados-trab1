@@ -15,5 +15,14 @@ class WrongKey(Exception):
 
 
 def deduplicate(df:pd.DataFrame, keys:list = []):
-    return None
+    if df is None:
+        raise NullDataframe("df cannot be None")
+
+    for key in keys:
+        if key not in df.columns:
+            raise WrongKey(f"key '{key}' not found in dataframe columns")
+
+    if keys:
+        return df.drop_duplicates(subset=keys)
+    return df.drop_duplicates()
 

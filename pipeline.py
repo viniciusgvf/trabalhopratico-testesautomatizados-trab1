@@ -22,7 +22,7 @@ def deduplicate(df:pd.DataFrame, keys:list = []):
         if key not in df.columns:
             raise WrongKey(f"key '{key}' not found in dataframe columns")
 
-    if keys:
-        return df.drop_duplicates(subset=keys)
-    return df.drop_duplicates()
+    group_cols = keys if keys else list(df.columns)
+    row_number = df.groupby(group_cols, dropna=False).cumcount()
+    return df[row_number == 0]
 
